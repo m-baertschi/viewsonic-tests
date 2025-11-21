@@ -1,0 +1,4 @@
+github.com/jpillora/backoff v1.0.0 h1:uvFg412JmmHBHw7iwprIxkPMI+sGQ4kzOWsMeHnm2EA=
+github.com/jpillora/backoff v1.0.0/go.mod h1:J/6gKK9jxlEcS3zixgDgUAsiuZ7yrSoa/FX5e0EB2j4=
+github.com/m-baertschi/viewsonic v0.0.0-20251016215817-0eb51070dc95 h1:jLIngVhzRosse7BTg8ur2KBnfmVBGCMdVoW7CEONFL4=
+github.com/m-baertschi/viewsonic v0.0.0-20251016215817-0eb51070dc95/go.mod h1:v94b9OhQ7NhapDFRf86oPIN0Jk9s3oprtlDavrABXZA=
